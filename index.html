@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bible Verse Design</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to bottom, #f5deb3, #fff8dc);
+            font-family: Georgia, serif;
+        }
+
+        .card {
+            width: 70%;
+            padding: 40px;
+            background-color: white;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .cross {
+            font-size: 50px;
+            color: goldenrod;
+        }
+
+        .verse {
+            font-size: 28px;
+            margin-top: 20px;
+            color: #333;
+            line-height: 1.5;
+        }
+
+        .reference {
+            margin-top: 20px;
+            font-size: 20px;
+            color: #777;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            background-color: goldenrod;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="cross">✝</div>
+
+        <div class="verse" id="verseText">
+            "I can do all things through Christ who strengthens me."
+        </div>
+
+        <div class="reference">
+            Philippians 4:13
+        </div>
+
+        <button onclick="changeVerse()">
+            Change Verse Style
+        </button>
+
+    </div>
+
+    <script>
+        function changeVerse() {
+            const verse = document.getElementById('verseText');
+
+            verse.style.color = '#8B0000';
+            verse.style.fontStyle = 'italic';
+            verse.style.fontSize = '32px';
+        }
+    </script>
+
+</body>
+</html>
